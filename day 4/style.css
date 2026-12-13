@@ -1,0 +1,71 @@
+:root
+{
+    --background-color: #f0f0f0;
+    --text-color: #333;
+    --textarea-background-color: #fff;
+    --border-color: #ccc;
+    --button-background-color: #007bff;
+}
+body
+{   color: var(--text-color);
+    border-color: var(--border-color);
+    background-color: var(--background-color);
+    line-height: 1.6;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+body.dark
+{
+    --background-color: #333;
+    --text-color: #fff;
+    --border-color: #555;
+    --button-background-color: #1a73e8;
+    --textarea-background-color: #444;
+   
+}
+
+/*character-counter classes*/
+.warning
+{
+    color: #ff9800;
+}
+.over
+{
+    color: #f44336;
+    font-weight: bold;
+}
+#char-count, #word-count
+{
+    font-size: 0.9em;
+   
+    margin-top: 5px;
+}
+/*textarea styling*/
+textarea
+{
+    background-color: var(--textarea-background-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 1em;
+    resize: vertical;
+}
+/*button styling*/
+button
+{
+    background-color: var(--button-background-color);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 1em;
+    border-radius: 5px;
+}
+/*button hover effect*/
+button:hover
+{
+    background-color: var(--button-background-color);
+}
